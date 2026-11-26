@@ -1,6 +1,6 @@
 # Gustavo Bueno da Silva
 
-**Desenvolvedor backend júnior** | Santa Catarina, Brasil | Aberto a vagas 100% remotas
+**Desenvolvedor backend** | Santa Catarina, Brasil
 
 Programo em Python desde o fim de 2024 e também trabalho com TypeScript/Node.js. Hoje desenvolvo sistemas internos para a Dudu Bebidas, usados na rotina da empresa.
 
